@@ -1,0 +1,795 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkyCelling — Натяжные потолки в Москве и области</title>
+    <meta name="description" content="Установка натяжных потолков под ключ за 1 день. Бесплатный замер. Гарантия 10 лет. Цена от 1000 ₽/м².">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"> -->
+    
+    <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+    <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=satoshi@300,400,500,600,700,800&display=swap">
+
+
+    <link rel="icon" type="image/x-icon" href="assets/favicon/favicon.ico">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Хедер -->
+    <header class="header">
+        <div class="container header__container">
+            <a href="/" class="logo">
+                <span class="logo-icon">✨</span>
+                <span class="logo-text">Sky<span class="logo--accent">Celling</span></span>
+            </a>
+            <nav class="nav">
+                <a href="#hero" class="nav__link"><i class="fas fa-home"></i> Главная</a>
+                <a href="#gallery" class="nav__link"><i class="fas fa-images"></i> Работы</a>
+                <a href="#prices" class="nav__link"><i class="fas fa-tag"></i> Цены</a>
+                <a href="#calculator" class="nav__link"><i class="fas fa-calculator"></i> Калькулятор</a>
+                <a href="#reviews" class="nav__link"><i class="fas fa-star"></i> Отзывы</a>
+                <a href="#contacts" class="nav__link"><i class="fas fa-phone"></i> Контакты</a>
+            </nav>
+            <div class="header__actions">
+
+                <button class="theme-toggle" aria-label="Переключить тему">
+                    <i class="fas fa-sun theme-icon sun"></i>
+                    <i class="fas fa-moon theme-icon moon" style="display: none;"></i>
+                </button>
+                <button class="burger" aria-label="Открыть меню">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Секция Герой -->
+        <section id="hero" class="hero">
+            <div class="hero__bg"></div>
+            <div class="container hero__container">
+                <div class="hero__content">
+                    <div class="hero__badge">
+                        <span><i class="fas fa-bolt"></i> Установка за 1 день</span>
+                    </div>
+                    <h1 class="hero__title">
+                        <span class="hero__title-main">Натяжные потолки</span>
+                        <span class="hero__title-sub">в Москве и Московской области</span>
+                    </h1>
+                    <p class="hero__subtitle">Профессиональный монтаж с гарантией <strong>10 лет</strong> и бесплатным выездом замерщика.</p>
+                    <ul class="hero__list">
+                        <li><i class="fas fa-check-circle"></i> Бесплатный выезд замерщика</li>
+                        <li><i class="fas fa-check-circle"></i> Установка за 1 день</li>
+                        <li><i class="fas fa-check-circle"></i> Гарантия 10 лет</li>
+                        <li><i class="fas fa-check-circle"></i> Консультация по выбору материалов и типов монтажа!</li>
+                        <li><i class="fas fa-check-circle"></i> Работа профессиональным инструментом, без пыли и грязи!⛏️</li>
+                    </ul>
+                    <div class="hero__actions">
+                        <button class="btn btn--primary btn--with-icon open-form" data-type="measurement">
+                            <i class="fas fa-ruler-combined"></i> Бесплатный замер
+                        </button>
+                        <button class="btn btn--outline btn--with-icon open-form" data-type="callback">
+                            <i class="fas fa-calculator"></i> Рассчитать стоимость
+                        </button>
+                    </div>
+                    <div class="hero__stats">
+                        <div class="stat">
+                            <div class="stat__number">850+</div>
+                            <div class="stat__label">Выполненных работ</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat__number">10 лет</div>
+                            <div class="stat__label">Гарантия</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat__number">24/7</div>
+                            <div class="stat__label">Консультации</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero__image">
+                    <div class="swiper hero-swiper">
+                        <div class="swiper-wrapper" id="heroSwiperWrapper">
+                            <!-- Слайды загружаются через JS -->
+                        </div>
+                        <div class="swiper-button-next">
+                            <i class="fas fa-chevron-right"></i>
+                        </div>
+                        <div class="swiper-button-prev">
+                            <i class="fas fa-chevron-left"></i>
+                        </div>
+                        <div class="swiper-pagination"></div>
+                    </div>                  
+                </div>
+            </div>
+        </section>
+
+        <!-- Витрина работ -->
+        <section id="gallery" class="section gallery">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title">Наши работы</h2>
+                    <p class="section__subtitle">Более 850 успешно выполненных проектов в Москве и области</p>
+                </div>
+                <div class="filters">
+                    <button class="filter-btn active" data-filter="all">Все работы</button>
+                    <button class="filter-btn" data-filter="glossy">Глянцевые</button>
+                    <button class="filter-btn" data-filter="matt">Матовые</button>
+                    <button class="filter-btn" data-filter="satin">Сатиновые</button>
+                    <button class="filter-btn" data-filter="living">Гостиная</button>
+                    <button class="filter-btn" data-filter="kitchen">Кухня</button>
+                    <button class="filter-btn" data-filter="bathroom">Ванная</button>
+                </div>
+                <div class="gallery__grid">
+                    <!-- Галерея загружается через JS -->
+                </div>
+                <div class="section__footer">
+                    <button class="btn btn--outline" id="loadMoreGallery">
+                        <i class="fas fa-plus"></i> Показать ещё работы
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Калькулятор -->
+        <section id="calculator" class="section calculator">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title">Рассчитайте стоимость</h2>
+                    <p class="section__subtitle">Узнайте предварительную цену за 30 секунд</p>
+                </div>
+                <div class="calculator__wrapper">
+                    <div class="calculator__inputs">
+                        <div class="input-group">
+                            <label for="area" class="input-label">
+                                <i class="fas fa-ruler-combined"></i> Площадь помещения (м²)
+                            </label>
+                            <div class="input-with-slider">
+                                <input type="number" id="area" min="1" max="200" value="15" step="0.1">
+                                <div class="slider-container">
+                                    <input type="range" id="areaSlider" min="1" max="200" value="15" step="0.1" class="slider">
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="input-group">
+                            <label class="input-label">
+                                <i class="fas fa-palette"></i> Тип материала
+                            </label>
+                            <div class="material-select">
+                                <div class="material-option active" data-price="1000" data-material="matt">
+                                    <div class="material-icon">
+                                        <i class="fas fa-square"></i>
+                                    </div>
+                                    <div class="material-info">
+                                        <div class="material-name">Матовый</div>
+                                        <div class="material-price">от 1000 ₽/м²</div>
+                                    </div>
+                                    <div class="material-check">
+                                        <i class="fas fa-check"></i>
+                                    </div>
+                                </div>
+                                <div class="material-option" data-price="1150" data-material="glossy">
+                                    <div class="material-icon">
+                                        <i class="fas fa-sun"></i>
+                                    </div>
+                                    <div class="material-info">
+                                        <div class="material-name">Глянцевый</div>
+                                        <div class="material-price">от 1150 ₽/м²</div>
+                                    </div>
+                                    <div class="material-check">
+                                        <i class="fas fa-check"></i>
+                                    </div>
+                                </div>
+                                <div class="material-option" data-price="1300" data-material="satin">
+                                    <div class="material-icon">
+                                        <i class="fas fa-square"></i>
+                                    </div>
+                                    <div class="material-info">
+                                        <div class="material-name">Сатиновый</div>
+                                        <div class="material-price">от 1300 ₽/м²</div>
+                                    </div>
+                                    <div class="material-check">
+                                        <i class="fas fa-check"></i>
+                                    </div>
+                                </div>
+                                <div class="material-option" data-price="2000" data-material="design">
+                                    <div class="material-icon">
+                                        <i class="fas fa-star"></i>
+                                    </div>
+                                    <div class="material-info">
+                                        <div class="material-name">Дизайнерский</div>
+                                        <div class="material-price">от 2000 ₽/м²</div>
+                                    </div>
+                                    <div class="material-check">
+                                        <i class="fas fa-check"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="input-group">
+                            <label for="lights" class="input-label">
+                                <i class="fas fa-lightbulb"></i> Количество светильников
+                            </label>
+                            <div class="counter">
+                                <button class="counter-btn minus" data-target="lights">
+                                    <i class="fas fa-minus"></i>
+                                </button>
+                                <input type="number" id="lights" min="0" value="0" step="1">
+                                <button class="counter-btn plus" data-target="lights">
+                                    <i class="fas fa-plus"></i>
+                                </button>
+                            </div>
+                            <div class="input-hint">+ 600 ₽ за каждый</div>
+                        </div>
+                        
+                        <div class="input-group">
+                            <label for="chandeliers" class="input-label">
+                                <i class="fas fa-gem"></i> Количество люстр
+                            </label>
+                            <div class="counter">
+                                <button class="counter-btn minus" data-target="chandeliers">
+                                    <i class="fas fa-minus"></i>
+                                </button>
+                                <input type="number" id="chandeliers" min="0" value="0" step="1">
+                                <button class="counter-btn plus" data-target="chandeliers">
+                                    <i class="fas fa-plus"></i>
+                                </button>
+                            </div>
+                            <div class="input-hint">+ 1000 ₽ за каждую</div>
+                        </div>
+                    </div>
+                    
+                    <div class="calculator__result">
+                        <div class="result-card">
+                            <div class="result-header">
+                                <h3><i class="fas fa-receipt"></i> Итоговая стоимость</h3>
+                                <div class="result-badge">Предварительный расчёт</div>
+                            </div>
+                            <div class="price" id="totalPrice">15 000 ₽</div>
+                            <div class="result-details">
+                                <div class="detail">
+                                    <span>Материал:</span>
+                                    <span id="materialDetail">Матовый</span>
+                                </div>
+                                <div class="detail">
+                                    <span>Площадь:</span>
+                                    <span id="areaDetail">15 м²</span>
+                                </div>
+                                <div class="detail">
+                                    <span>Светильники:</span>
+                                    <span id="lightsDetail">0 шт</span>
+                                </div>
+                                <div class="detail">
+                                    <span>Люстры:</span>
+                                    <span id="chandeliersDetail">0 шт</span>
+                                </div>
+                            </div>
+                            <div class="result-hint">
+                                <i class="fas fa-info-circle"></i>
+                                Точную стоимость уточнит замерщик после осмотра помещения
+                            </div>
+                            <button class="btn btn--primary btn--with-icon open-form" data-type="calculation">
+                                <i class="fas fa-calendar-check"></i> Заказать с этой ценой
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Цены -->
+        <section id="prices" class="section prices">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title">Цены на материалы и работы</h2>
+                    <p class="section__subtitle">Прозрачная стоимость под ключ. В базовую цену входит: полотно, профиль, монтаж.</p>
+                </div>
+
+                <div class="price-filters">
+                    <button class="price-filter-btn active" data-filter="all">
+                        <i class="fas fa-layer-group"></i> Все материалы
+                    </button>
+                    <button class="price-filter-btn" data-filter="pvc">
+                        <i class="fas fa-film"></i> ПВХ-плёнка
+                    </button>
+                    <button class="price-filter-btn" data-filter="fabric">
+                        <i class="fas fa-th"></i> Тканевые
+                    </button>
+                    <button class="price-filter-btn" data-filter="services">
+                        <i class="fas fa-th"></i> ДОП УСЛУГИ
+                    </button>
+                </div>
+
+                <div class="price-tables">
+                    <!-- Таблица с материалами -->
+                    <div class="price-table" data-category="pvc fabric">
+                        <div class="price-table__header">
+                            <h3><i class="fas fa-euro-sign"></i> Стоимость материалов (за м²)</h3>
+                            <button class="price-table__toggle">
+                                <i class="fas fa-chevron-down"></i>
+                            </button>
+                        </div>
+                        <div class="table-responsive">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Материал</th>
+                                        <th>Характеристики</th>
+                                        <th>Цена от</th>
+                                        <th></th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr data-category="pvc glossy">
+                                        <td>
+                                            <div class="material-cell">
+                                                <div class="material-color" style="background: #3498db;"></div>
+                                                <strong>Глянцевый (ПВХ)</strong>
+                                            </div>
+                                        </td>
+                                        <td>Эффект зеркала, визуально увеличивает пространство</td>
+                                        <td class="price-cell">1150 ₽</td>
+                                        <td>
+                                            <button class="btn btn--small open-form" data-type="calculation">
+                                                <i class="fas fa-shopping-cart"></i>
+                                            </button>
+                                        </td>
+                                    </tr>
+                                    <tr data-category="pvc matt">
+                                        <td>
+                                            <div class="material-cell">
+                                                <div class="material-color" style="background: #2ecc71;"></div>
+                                                <strong>Матовый (ПВХ)</strong>
+                                            </div>
+                                        </td>
+                                        <td>Классика, скрывает неровности, без бликов</td>
+                                        <td class="price-cell">1000 ₽</td>
+                                        <td>
+                                            <button class="btn btn--small open-form" data-type="calculation">
+                                                <i class="fas fa-shopping-cart"></i>
+                                            </button>
+                                        </td>
+                                    </tr>
+                                    <tr data-category="pvc satin">
+                                        <td>
+                                            <div class="material-cell">
+                                                <div class="material-color" style="background: #9b59b6;"></div>
+                                                <strong>Сатиновый (ПВХ)</strong>
+                                            </div>
+                                        </td>
+                                        <td>Мягкий блеск, благородная фактура</td>
+                                        <td class="price-cell">1300 ₽</td>
+                                        <td>
+                                            <button class="btn btn--small open-form" data-type="calculation">
+                                                <i class="fas fa-shopping-cart"></i>
+                                            </button>
+                                        </td>
+                                    </tr>
+                                    <tr data-category="fabric matt">
+                                        <td>
+                                            <div class="material-cell">
+                                                <div class="material-color" style="background: #e74c3c;"></div>
+                                                <strong>Тканевый (матовый)</strong>
+                                            </div>
+                                        </td>
+                                        <td>Бесшовный до 5 м, дышащий, экологичный</td>
+                                        <td class="price-cell">2700 ₽</td>
+                                        <td>
+                                            <button class="btn btn--small open-form" data-type="calculation">
+                                                <i class="fas fa-shopping-cart"></i>
+                                            </button>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+<!-- Таблица с дополнительными услугами -->
+<div class="price-table" data-category="services">
+    <div class="price-table__header">
+        <h3><i class="fas fa-tools"></i> Дополнительные услуги</h3>
+        <button class="price-table__toggle">
+            <i class="fas fa-chevron-down"></i>
+        </button>
+    </div>
+    <div class="table-responsive">
+        <table>
+            <thead>
+                <tr>
+                    <th>Услуга</th>
+                    <th>Описание</th>
+                    <th>Цена</th>
+                    <th></th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Демонтаж старого потолка</td>
+                    <td>Аккуратный демонтаж без пыли</td>
+                    <td class="price-cell">150 ₽/м²</td>
+                    <td>
+                        <button class="btn btn--small open-form" data-type="calculation">
+                            <i class="fas fa-shopping-cart"></i>
+                        </button>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Установка светильника</td>
+                    <td>Монтаж точечного светильника (без стоимости светильника)</td>
+                    <td class="price-cell">600 ₽/шт</td>
+                    <td>
+                        <button class="btn btn--small open-form" data-type="calculation">
+                            <i class="fas fa-shopping-cart"></i>
+                        </button>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Установка люстры</td>
+                    <td>Подключение и монтаж люстры (без стоимости люстры)</td>
+                    <td class="price-cell">1000 ₽/шт</td>
+                    <td>
+                        <button class="btn btn--small open-form" data-type="calculation">
+                            <i class="fas fa-shopping-cart"></i>
+                        </button>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Установка карниза</td>
+                    <td>Монтаж потолочного карниза для штор</td>
+                    <td class="price-cell">от 600 ₽/шт</td>
+                    <td>
+                        <button class="btn btn--small open-form" data-type="calculation">
+                            <i class="fas fa-shopping-cart"></i>
+                        </button>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Обход труб</td>
+                    <td>Аккуратный обход коммуникаций</td>
+                    <td class="price-cell">400 ₽/шт</td>
+                    <td>
+                        <button class="btn btn--small open-form" data-type="calculation">
+                            <i class="fas fa-shopping-cart"></i>
+                        </button>
+                    </td>
+                </tr>
+                                <tr>
+                    <td>Обход угла</td>
+                    <td>Аккуратный обход углов</td>
+                    <td class="price-cell">350 ₽/шт</td>
+                    <td>
+                        <button class="btn btn--small open-form" data-type="calculation">
+                            <i class="fas fa-shopping-cart"></i>
+                        </button>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+                <div class="price-note">
+                    <div class="note-icon">
+                        <i class="fas fa-gem"></i>
+                    </div>
+                    <div class="note-content">
+                        <h4>Особые условия для крупных объектов</h4>
+                        <p>При заказе от 50 м² — скидка 10%. При заказе от 100 м² — скидка 15% скидка.</p>
+                        <button class="btn btn--primary open-form" data-type="calculation">
+                            <i class="fas fa-percentage"></i> Получить коммерческое предложение
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Отзывы -->
+        <section id="reviews" class="section reviews">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title">Отзывы клиентов</h2>
+                    <p class="section__subtitle">Более 200 реальных отзывов от наших клиентов</p>
+                </div>
+                
+                <div class="reviews__container">
+                    <!-- Отзывы загружаются через JS -->
+                </div>
+                
+                <div class="reviews__form">
+                    <div class="form-header">
+                        <div class="form-icon">
+                            <i class="fas fa-comment-dots"></i>
+                        </div>
+                        <h3>Оставить отзыв</h3>
+                        <p class="form-subtitle">Поделитесь своим опытом работы с нами</p>
+                    </div>
+                    
+                    <form id="reviewForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="reviewName" class="input-label">
+                                    <i class="fas fa-user"></i> Ваше имя *
+                                </label>
+                                <input type="text" id="reviewName" name="name" required 
+                                       placeholder="Иван Петров">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="reviewPhone" class="input-label">
+                                    <i class="fas fa-phone"></i> Телефон
+                                </label>
+                                <input type="tel" id="reviewPhone" name="phone" 
+                                       placeholder="+7 (999) 123-45-67">
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="input-label">
+                                <i class="fas fa-star"></i> Оценка
+                            </label>
+                            <div class="rating-container">
+                                <div class="rating-stars">
+                                    <input type="radio" id="star5" name="rating" value="5" checked>
+                                    <label for="star5" title="Отлично">
+                                        <i class="fas fa-star"></i>
+                                    </label>
+                                    <input type="radio" id="star4" name="rating" value="4">
+                                    <label for="star4" title="Хорошо">
+                                        <i class="fas fa-star"></i>
+                                    </label>
+                                    <input type="radio" id="star3" name="rating" value="3">
+                                    <label for="star3" title="Нормально">
+                                        <i class="fas fa-star"></i>
+                                    </label>
+                                    <input type="radio" id="star2" name="rating" value="2">
+                                    <label for="star2" title="Плохо">
+                                        <i class="fas fa-star"></i>
+                                    </label>
+                                    <input type="radio" id="star1" name="rating" value="1">
+                                    <label for="star1" title="Ужасно">
+                                        <i class="fas fa-star"></i>
+                                    </label>
+                                </div>
+                                <div class="rating-text" id="ratingText">Отлично (5/5)</div>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="reviewText" class="input-label">
+                                <i class="fas fa-edit"></i> Текст отзыва *
+                            </label>
+                            <textarea id="reviewText" name="text" rows="4" required 
+                                      placeholder="Расскажите о вашем опыте работы с нами..."></textarea>
+                            <div class="char-counter">
+                                <span id="charCount">0</span>/500 символов
+                            </div>
+                        </div>
+                        
+                        <div class="form-actions">
+                            <button type="submit" class="btn btn--primary btn--with-icon">
+                                <i class="fas fa-paper-plane"></i> Отправить отзыв
+                            </button>
+                            <div class="form-hint">
+                                <i class="fas fa-shield-alt"></i> Ваши данные защищены
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Форма заявки -->
+        <div class="modal" id="orderModal">
+            <div class="modal__content">
+                <button class="modal__close">
+                    <i class="fas fa-times"></i>
+                </button>
+                <div class="modal__header">
+                    <div class="modal__icon">
+                        <i class="fas fa-paper-plane"></i>
+                    </div>
+                    <h2 class="modal__title">Оставить заявку</h2>
+                    <p class="modal__subtitle">Мы перезвоним вам в течение 15 минут</p>
+                </div>
+                <form id="orderForm">
+                    <input type="hidden" name="form_type" id="formType" value="measurement">
+                    <div class="form-group">
+                        <label for="name" class="input-label">
+                            <i class="fas fa-user"></i> Имя *
+                        </label>
+                        <input type="text" id="name" name="name" required placeholder="Ваше имя">
+                    </div>
+                    <div class="form-group">
+                        <label for="phone" class="input-label">
+                            <i class="fas fa-phone"></i> Телефон *
+                        </label>
+                        <input type="tel" id="phone" name="phone" placeholder="+7 (999) 123-45-67" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="address" class="input-label">
+                            <i class="fas fa-map-marker-alt"></i> Адрес (для замера)
+                        </label>
+                        <input type="text" id="address" name="address" placeholder="Улица, дом, квартира">
+                    </div>
+                    <div class="form-group">
+                        <label for="comment" class="input-label">
+                            <i class="fas fa-comment"></i> Комментарий
+                        </label>
+                        <textarea id="comment" name="comment" rows="3" placeholder="Например: кухня 12 м², хочу матовый потолок с 3 светильниками"></textarea>
+                    </div>
+                    <div class="form-group checkbox">
+                        <input type="checkbox" id="agreement" name="agreement" required>
+                        <label for="agreement">
+                            Я соглашаюсь с <a href="#" class="accent-link">политикой конфиденциальности</a>
+                        </label>
+                    </div>
+                    <button type="submit" class="btn btn--primary btn--block btn--with-icon">
+                        <i class="fas fa-paper-plane"></i> Отправить заявку
+                    </button>
+                </form>
+            </div>
+        </div>
+
+        <!-- CTA Блок -->
+        <section class="section cta">
+            <div class="container">
+                <div class="cta__content">
+                    <h2 class="cta__title">Готовы преобразить ваше пространство?</h2>
+                    <p class="cta__subtitle">Оставьте заявку</p>
+                    <button class="btn btn--primary btn--large open-form" data-type="measurement">
+                        <i class="fas fa-gem"></i> 👈 Жми сюда — и мы свяжемся с тобой!
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Контакты -->
+        <section id="contacts" class="section contacts">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title">Контакты</h2>
+                    <p class="section__subtitle">Свяжитесь с нами удобным для вас способом</p>
+                </div>
+                <div class="contacts__wrapper">
+                    <div class="contacts__info">
+                        <div class="contact-card">
+                            <div class="contact-card__header">
+                                <h3><i class="fas fa-building"></i> SkyCelling - Скорость и Качество </h3>
+                                <div class="contact-badge">Принимаем заявки 24/7</div>
+                            </div>
+                            <div class="contact-list">
+                                <div class="contact-item">
+                                    <div class="contact-icon">
+                                        <i class="fas fa-phone-alt"></i>
+                                    </div>
+                                    <div class="contact-content">
+                                        <div class="contact-label">Телефон</div>
+                                        <a href="tel:+74951234567" class="contact-value">+7 (495) 123-45-67</a>
+                                    </div>
+                                </div>
+                                <div class="contact-item">
+                                    <div class="contact-icon">
+                                        <i class="fas fa-envelope"></i>
+                                    </div>
+                                    <div class="contact-content">
+                                        <div class="contact-label">Email</div>
+                                        <a href="mailto:info@ceilingpro.ru" class="contact-value">info@ceilingpro.ru</a>
+                                    </div>
+                                </div>
+                                <div class="contact-item">
+                                    <div class="contact-icon">
+                                        <i class="fas fa-clock"></i>
+                                    </div>
+                                    <div class="contact-content">
+                                        <div class="contact-label">Режим работы</div>
+                                        <div class="contact-value">Ежедневно 9:00-21:00</div>
+                                    </div>
+                                </div>
+                                <div class="contact-item">
+                                    <div class="contact-icon">
+                                        <i class="fas fa-map-marker-alt"></i>
+                                    </div>
+                                    <div class="contact-content">
+                                        <div class="contact-label">Адрес</div>
+                                        <div class="contact-value">Москва, ул. Примерная, д. 1</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="social-links">
+                                <a href="https://vk.com" class="social-link vk" target="_blank" title="ВКонтакте">
+                                    <i class="fab fa-vk"></i>
+                                </a>
+                                <a href="https://t.me" class="social-link tg" target="_blank" title="Telegram">
+                                    <i class="fab fa-telegram"></i>
+                                </a>
+                                <a href="https://instagram.com" class="social-link inst" target="_blank" title="Instagram">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                                <a href="https://wa.me/74951234567" class="social-link wa" target="_blank" title="WhatsApp">
+                                    <i class="fab fa-whatsapp"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contacts__map">
+                        <div class="map-container" id="map">
+                            <div class="map-placeholder">
+                                <div class="map-icon">
+                                    <i class="fas fa-map-marked-alt"></i>
+                                </div>
+                                <h3>Карта проезда</h3>
+                                <p>Москва, ул. Примерная, д. 1</p>
+                                <button class="btn btn--outline" onclick="window.open('https://yandex.ru/maps/?text=Москва, ул. Примерная, д. 1', '_blank')">
+                                    <i class="fas fa-directions"></i> Построить маршрут
+                                </button>
+                            </div>
+                        </div>
+                        <div class="map-info">
+                            <p><i class="fas fa-car"></i> Бесплатная консультация для клиентов</p>
+                            <p><i class="fas fa-wifi"></i> Быстрая связь, без накручивания ценника</p>
+                            <p><i class="fas fa-coffee"></i> Наши сотрудники вежливые и ламповые 😉</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__main">
+                    <div class="footer__logo">
+                        <a href="/" class="logo">
+                            <span class="logo-icon">✨</span>
+                            <span class="logo-text">Sky<span class="logo--accent">Celling</span></span>
+                        </a>
+                        <p class="footer__description">Профессиональные натяжные потолки в Москве и области</p>
+                    </div>
+                    <div class="footer__nav">
+                        <div class="footer__nav-column">
+                            <h4>Услуги</h4>
+                            <a href="#gallery">Натяжные потолки</a>
+                            <a href="#prices">Цены</a>
+                            <a href="#calculator">Расчёт</a>
+                            <a href="#reviews">Отзывы</a>
+                        </div>
+                        <div class="footer__nav-column">
+                            <h4>Информация</h4>
+                            <a href="#">Гарантия</a>
+                            <a href="#">Оплата</a>
+                            <a href="#">Доставка</a>
+                            <a href="#contacts">Контакты</a>
+                        </div>
+                        <div class="footer__nav-column">
+                            <h4>Контакты</h4>
+                            <a href="tel:+74951234567">+7 (495) 123-45-67</a>
+                            <a href="mailto:info@ceilingpro.ru">info@ceilingpro.ru</a>
+                            <p>Москва, ул. Примерная, д. 1</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer__bottom">
+                    <p>© 2024 SkyCelling. Все права защищены.</p>
+                    <p>Цены указаны для ознакомления и не являются публичной офертой.</p>
+                    <div class="footer__links">
+                        <a href="#">Политика конфиденциальности</a>
+                        <a href="#">Пользовательское соглашение</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Подключение скриптов -->
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+</body>
+</html>
